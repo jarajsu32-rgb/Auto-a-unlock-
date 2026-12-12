@@ -114,7 +114,6 @@ async def start_cmd(c, m):
 # --- MAIN ASYNC RUNNER ---
 async def main():
     threading.Thread(target=run_health_check, daemon=True).start()
-
 await app.start()
     print("🤖 Bot started successfully with Render Fix!")
 
