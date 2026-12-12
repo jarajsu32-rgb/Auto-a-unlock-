@@ -45,7 +45,7 @@ P1 = "AgACAgUAAxkBAAMMasQY1nPzG10R-dI1NsaxYcWCMv4AAnoPaxsXmglW1AUfkBc7r-cACAEAAw
 
 app = Client("my_bot2", api_id=API_ID, api_hash=API_HASH, bot_token=BOT_TOKEN)
 
-SHARE_URL = "https://t.me/share/url?url=https://t.me/%2BBt_BHGqeAllhOTk5"
+SHARE_URL = "https://t.me/share/url?url=https://t.me/%2BVHw97vd-uRxjZGM5"
 
 
 def get_keyboard():
